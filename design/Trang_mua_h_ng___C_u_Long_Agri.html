@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang mua hàng — Cửu Long Agri | Thanh toán &amp; Đặt máy</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="260dc34c96d1b0d3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#157A3C',
+        'on-primary': '#FFFFFF',
+        'primary-dark': '#0E5A2B',
+        'on-primary-dark': '#FFFFFF',
+        'primary-tint': '#E8F5ED',
+        'on-primary-tint': '#0E5A2B',
+        'safety-orange': '#E85D04',
+        'on-safety-orange': '#11161B',
+        'safety-orange-hover': '#C84E02',
+        'safety-orange-tint': '#FFF2EA',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E242B',
+        'surface-alt': '#F5F7F6',
+        'on-surface-alt': '#1E242B',
+        'on-surface-variant': '#52606D',
+        'charcoal': '#1E242B',
+        'on-charcoal': '#FFFFFF',
+        'outline-variant': '#E2E8F0',
+        'outline': '#CBD5E1',
+        'success': '#157A3C',
+        'zalo-blue': '#0068FF',
+        'on-zalo-blue': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-alt text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Simplified Checkout Header -->
+    <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+      <div class="max-w-[1280px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Logo -->
+        <a href="../homepage/TrangChu.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-primary tracking-tight leading-none" data-design-text-token="title-lg">CỬU LONG AGRI</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Đặt hàng &amp; Thanh toán an toàn</span>
+          </div>
+        </a>
+
+        <!-- Right: Back link & Hotline Support -->
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../product-detail/SanPhamDJI12000iEP.html" class="hidden sm:inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Quay lại trang sản phẩm</span>
+          </a>
+
+          <a href="tel:0900123456" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded bg-primary-tint text-on-primary-tint border border-primary/20">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">support_agent</span>
+            <div class="flex flex-col leading-tight">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Hỗ trợ đặt hàng 24/7</span>
+              <span class="font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">0900 123 456</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- 1. Top Progress Stepper (Centered) -->
+        <nav aria-label="Tiến trình đặt hàng" class="bg-surface border border-outline-variant rounded-lg px-gutter-lg py-gutter-md">
+          <ol class="max-w-3xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-gutter-md items-center">
+            <!-- Step 1: Completed -->
+            <li class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Bước 1</span>
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Chọn sản phẩm</span>
+              </div>
+            </li>
+
+            <!-- Step 2: Active -->
+            <li class="flex items-center gap-gutter-sm" aria-current="step">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md tabular-nums shrink-0 ring-4 ring-primary-tint" data-design-text-token="label-md">2</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Bước 2</span>
+                <span class="font-title text-label-lg text-primary" data-design-text-token="label-lg">Thông tin đặt hàng</span>
+              </div>
+            </li>
+
+            <!-- Step 3: Pending -->
+            <li class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-surface-alt border border-outline text-on-surface-variant flex items-center justify-center font-label text-label-md tabular-nums shrink-0" data-design-text-token="label-md">3</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Bước 3</span>
+                <span class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Thanh toán QR</span>
+              </div>
+            </li>
+
+            <!-- Step 4: Pending -->
+            <li class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-surface-alt border border-outline text-on-surface-variant flex items-center justify-center font-label text-label-md tabular-nums shrink-0" data-design-text-token="label-md">4</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Bước 4</span>
+                <span class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Hoàn tất</span>
+              </div>
+            </li>
+          </ol>
+        </nav>
+
+        <!-- 2. Main 2-Column Layout (Left 62% Form, Right 38% Sticky Order Summary) -->
+        <div class="grid grid-cols-1 lg:grid-cols-[62fr_38fr] gap-gutter-xl items-start">
+
+          <!-- Left Column -->
+          <div class="flex flex-col gap-gutter-lg">
+
+            <!-- Card 1: Thông tin người nhận & Giao máy -->
+            <section class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center gap-gutter-sm pb-gutter-sm border-b border-outline-variant">
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">local_shipping</span>
+                <h1 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Thông tin người nhận &amp; Giao máy</h1>
+              </header>
+
+              <!-- Full Name & Phone Number side-by-side -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1.5">
+                  <label for="full-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Họ và tên *</label>
+                  <input id="full-name" type="text" required placeholder="Ví dụ: Nguyễn Văn Hùng" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Số điện thoại *</label>
+                  <input id="phone" type="tel" required placeholder="Ví dụ: 0918 456 789" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary tabular-nums">
+                </div>
+              </div>
+
+              <!-- Address Dropdowns -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <div class="flex flex-col gap-1.5">
+                  <label for="province" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tỉnh / Thành phố *</label>
+                  <select id="province" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value>Chọn Tỉnh / Thành</option>
+                    <option value="dong-thap" selected>Đồng Tháp</option>
+                    <option value="an-giang">An Giang</option>
+                    <option value="can-tho">TP. Cần Thơ</option>
+                    <option value="long-an">Long An</option>
+                    <option value="gia-lai">Gia Lai</option>
+                    <option value="dak-lak">Đắk Lắk</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="district" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Quận / Huyện *</label>
+                  <select id="district" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value>Chọn Quận / Huyện</option>
+                    <option value="thap-muoi" selected>Huyện Tháp Mười</option>
+                    <option value="cao-lanh">TP. Cao Lãnh</option>
+                    <option value="tam-nong">Huyện Tam Nông</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="ward" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Phường / Xã *</label>
+                  <select id="ward" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value>Chọn Phường / Xã</option>
+                    <option value="my-an" selected>Thị trấn Mỹ An</option>
+                    <option value="phu-dien">Xã Phú Điền</option>
+                    <option value="doc-binh-kieu">Xã Đốc Binh Kiều</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Detailed Address -->
+              <div class="flex flex-col gap-1.5">
+                <label for="street-address" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Địa chỉ nhận hàng cụ thể *</label>
+                <input id="street-address" type="text" placeholder="Địa chỉ nhận hàng cụ thể — nhà riêng, kho hoặc trạm bay" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+              </div>
+
+              <!-- Order Note -->
+              <div class="flex flex-col gap-1.5">
+                <label for="order-note" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Ghi chú đơn hàng</label>
+                <textarea id="order-note" rows="2" placeholder="Ghi chú giao hàng, yêu cầu thời gian nhận máy" class="w-full rounded border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary"></textarea>
+              </div>
+
+              <!-- VAT Invoice Checkbox Toggle -->
+              <div class="border-t border-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <label class="flex items-start gap-gutter-sm cursor-pointer">
+                  <input id="vat-checkbox" type="checkbox" class="mt-0.5 rounded-sm border-outline text-primary focus:ring-primary">
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Yêu cầu xuất hóa đơn VAT cho công ty / Hợp tác xã</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Chọn mục này để hiển thị ô nhập Mã số thuế và tên đơn vị xuất hóa đơn điện tử.</span>
+                  </div>
+                </label>
+
+                <div id="vat-fields" hidden class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                  <div class="flex flex-col gap-1">
+                    <label for="vat-company" class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Tên công ty / HTX</label>
+                    <input id="vat-company" type="text" placeholder="HTX Dịch vụ Nông nghiệp..." class="w-full rounded border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface focus:border-primary focus:ring-primary">
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label for="vat-mst" class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Mã số thuế</label>
+                    <input id="vat-mst" type="text" placeholder="1400123456" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 font-mono text-mono-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Card 2: Phương thức thanh toán -->
+            <section class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center gap-gutter-sm pb-gutter-sm border-b border-outline-variant">
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">payments</span>
+                <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Phương thức thanh toán</h2>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Chọn phương thức thanh toán">
+                <!-- Option 1: VietQR (Selected by default) -->
+                <label class="payment-option border-2 border-primary bg-primary-tint rounded p-gutter-md flex items-start gap-gutter-md cursor-pointer transition-colors duration-state-change ease-state-change">
+                  <input type="radio" name="payment-method" value="vietqr" checked class="mt-1 text-primary focus:ring-primary">
+                  <span class="material-symbols-outlined text-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">qr_code_2</span>
+                  <div class="flex-1 flex flex-col gap-1">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Chuyển khoản nhanh bằng mã VietQR</span>
+                      <span class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Khuyên dùng · Xác nhận ngay</span>
+                    </div>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                      Quét mã QR bằng ứng dụng ngân hàng, không cần nhập tay số tài khoản.
+                    </p>
+                  </div>
+                </label>
+
+                <!-- Option 2: Deposit 20% -->
+                <label class="payment-option border border-outline-variant bg-surface hover:border-primary rounded p-gutter-md flex items-start gap-gutter-md cursor-pointer transition-colors duration-state-change ease-state-change">
+                  <input type="radio" name="payment-method" value="deposit20" class="mt-1 text-primary focus:ring-primary">
+                  <span class="material-symbols-outlined text-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">account_balance_wallet</span>
+                  <div class="flex-1 flex flex-col gap-1">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Đặt cọc trước 20% qua QR, phần còn lại thanh toán khi nhận máy</span>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                      Thanh toán phần còn lại trực tiếp cho kỹ thuật viên giao máy sau khi chạy thử đạt yêu cầu.
+                    </p>
+                  </div>
+                </label>
+
+                <!-- Option 3: COD -->
+                <label class="payment-option border border-outline-variant bg-surface hover:border-primary rounded p-gutter-md flex items-start gap-gutter-md cursor-pointer transition-colors duration-state-change ease-state-change">
+                  <input type="radio" name="payment-method" value="cod" class="mt-1 text-primary focus:ring-primary">
+                  <span class="material-symbols-outlined text-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">local_atm</span>
+                  <div class="flex-1 flex flex-col gap-1">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Thanh toán tiền mặt khi nhận hàng (COD)</span>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                      Kiểm tra tem niêm phong, phụ kiện và chạy thử tải thực tế trước khi thanh toán.
+                    </p>
+                  </div>
+                </label>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- Right Column: Sticky Order Summary Card -->
+          <aside class="lg:sticky lg:top-24 bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between pb-gutter-sm border-b border-outline-variant">
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Tóm tắt đơn hàng</h2>
+              <span class="font-label text-label-sm text-primary bg-primary-tint px-2.5 py-1 rounded-full tabular-nums" data-design-text-token="label-sm">1 sản phẩm</span>
+            </header>
+
+            <!-- Product Item Row -->
+            <div class="flex items-start gap-gutter-md pb-gutter-md border-b border-outline-variant">
+              <div class="w-20 h-20 rounded bg-surface-alt border border-outline-variant p-1 shrink-0 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrATHLmVIC3yRT8nA0J5Xr7iSAazWHFH7d0S6Z7N2ENzNdmStoCOc7gss8V1ekZiE8_UQkY-L9mG60H1f2P4DHPA4-yAA7uT9yRly9oSksLBBs_fPToByfFqUDneMQo9ekNazarG5SGy9g9R3_WIBe7YNWkE_Ias9XDc_SpKxN9s3xMtEzXQjg13pQt5goPvrMB7Z1t01HwVCV8XhHgpj7Sl4IGxcyC5z9TuFF9z7ZslfbAxCkszA_ftQlg9" alt="Máy phát điện DJI D12000iEP" class="w-full h-full object-cover rounded-sm" data-stitch-original-src="33d561765fb050b4===../../images/product_d12000iep.jpg">
+              </div>
+              <div class="flex-1 flex flex-col gap-1.5">
+                <span class="font-title text-title-md text-on-surface leading-snug" data-design-text-token="title-md">Máy phát điện DJI D12000iEP</span>
+                <span class="font-mono text-mono-md text-on-surface-variant" data-design-text-token="mono-md">SKU: DJI-D12000IEP</span>
+                <div class="flex items-center justify-between gap-gutter-sm pt-1">
+                  <div class="inline-flex items-center border border-outline-variant rounded bg-surface-alt">
+                    <button id="summary-minus" type="button" aria-label="Giảm số lượng" class="w-7 h-7 flex items-center justify-center font-label text-label-lg text-on-surface hover:bg-surface">-</button>
+                    <span id="summary-qty" class="w-8 text-center font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">1</span>
+                    <button id="summary-plus" type="button" aria-label="Tăng số lượng" class="w-7 h-7 flex items-center justify-center font-label text-label-lg text-on-surface hover:bg-surface">+</button>
+                  </div>
+                  <span id="summary-item-price" class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">38.500.000₫</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Promo Code Input -->
+            <div class="flex items-center gap-gutter-sm">
+              <input type="text" aria-label="Mã giảm giá hoặc mã đại lý" placeholder="Nhập mã ưu đãi / mã đại lý" class="flex-1 rounded border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+              <button type="button" class="px-gutter-md py-2 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-md transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-md">Áp dụng</span>
+              </button>
+            </div>
+
+            <!-- Price Breakdown -->
+            <div class="flex flex-col gap-gutter-sm py-gutter-sm border-y border-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Tạm tính</span>
+                <span id="summary-subtotal" class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">38.500.000₫</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Phí vận chuyển</span>
+                <span class="font-label text-label-md text-primary text-right" data-design-text-token="label-md">Miễn phí nội tỉnh / Hỗ trợ chành xe</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Giảm giá</span>
+                <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg">0₫</span>
+              </div>
+            </div>
+
+            <!-- Bold Total -->
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tổng thanh toán:</span>
+              <span id="summary-total" class="font-headline text-headline-md text-safety-orange tabular-nums" data-design-text-token="headline-md">38.500.000₫</span>
+            </div>
+
+            <!-- Large Full-Width Orange CTA Button -->
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-4 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+              <span data-design-text-token="label-lg">XÁC NHẬN ĐẶT HÀNG &amp; TẠO MÃ QR</span>
+            </button>
+
+            <!-- Security Reassurance Line -->
+            <div class="flex items-start gap-gutter-xs text-on-surface-variant pt-1">
+              <span class="material-symbols-outlined text-primary text-title-md shrink-0 mt-0.5" aria-hidden="true">lock</span>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">
+                Thông tin được bảo mật. Kỹ thuật viên gọi xác nhận trước khi xuất kho.
+              </p>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Minimal Checkout Footer -->
+    <footer class="bg-charcoal text-on-charcoal border-t border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">© 2026 Cửu Long Agri · MST: 0316 842 910 · Số 258 Quốc lộ 1A, P. Tân Tạo, Q. Bình Tân, TP. HCM</p>
+        <span class="font-label text-label-sm text-outline tabular-nums" data-design-text-token="label-sm">Hotline hỗ trợ: 0900 123 456</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const vatCheckbox = document.getElementById('vat-checkbox');
+      const vatFields = document.getElementById('vat-fields');
+      if (vatCheckbox && vatFields) {
+        vatCheckbox.addEventListener('change', () => {
+          if (vatCheckbox.checked) {
+            vatFields.removeAttribute('hidden');
+          } else {
+            vatFields.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      const paymentLabels = document.querySelectorAll('.payment-option');
+      const paymentRadios = document.querySelectorAll('input[name="payment-method"]');
+      paymentRadios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          paymentLabels.forEach((label) => {
+            label.classList.remove('border-2', 'border-primary', 'bg-primary-tint');
+            label.classList.add('border', 'border-outline-variant', 'bg-surface');
+          });
+          const parent = radio.closest('.payment-option');
+          if (parent) {
+            parent.classList.remove('border', 'border-outline-variant', 'bg-surface');
+            parent.classList.add('border-2', 'border-primary', 'bg-primary-tint');
+          }
+        });
+      });
+
+      const unitPrice = 38500000;
+      const qtyEl = document.getElementById('summary-qty');
+      const itemPriceEl = document.getElementById('summary-item-price');
+      const subtotalEl = document.getElementById('summary-subtotal');
+      const totalEl = document.getElementById('summary-total');
+      const minusBtn = document.getElementById('summary-minus');
+      const plusBtn = document.getElementById('summary-plus');
+
+      function formatVND(amount) {
+        return amount.toLocaleString('vi-VN') + '₫';
+      }
+
+      function updatePrices(qty) {
+        const total = unitPrice * qty;
+        if (qtyEl) qtyEl.textContent = String(qty);
+        if (itemPriceEl) itemPriceEl.textContent = formatVND(total);
+        if (subtotalEl) subtotalEl.textContent = formatVND(total);
+        if (totalEl) totalEl.textContent = formatVND(total);
+      }
+
+      if (minusBtn && plusBtn && qtyEl) {
+        minusBtn.addEventListener('click', () => {
+          const cur = parseInt(qtyEl.textContent || '1', 10);
+          if (cur > 1) updatePrices(cur - 1);
+        });
+        plusBtn.addEventListener('click', () => {
+          const cur = parseInt(qtyEl.textContent || '1', 10);
+          updatePrices(cur + 1);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

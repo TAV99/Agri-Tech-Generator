@@ -1,0 +1,6 @@
+{
+  "name": "Cửu Long Agri",
+  "description": "Cửa hàng máy phát điện nông nghiệp công suất cao, trạm sạc nhanh máy bay phun thuốc DJI Agras và phụ kiện chính hãng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

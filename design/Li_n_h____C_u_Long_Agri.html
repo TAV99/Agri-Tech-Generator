@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ — Cửu Long Agri | Tư Vấn Kỹ Thuật &amp; Báo Giá</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="260dc34c96d1b0d3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#157A3C',
+        'on-primary': '#FFFFFF',
+        'primary-dark': '#0E5A2B',
+        'on-primary-dark': '#FFFFFF',
+        'primary-tint': '#E8F5ED',
+        'on-primary-tint': '#0E5A2B',
+        'safety-orange': '#E85D04',
+        'on-safety-orange': '#11161B',
+        'safety-orange-hover': '#C84E02',
+        'safety-orange-tint': '#FFF2EA',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E242B',
+        'surface-alt': '#F5F7F6',
+        'on-surface-alt': '#1E242B',
+        'on-surface-variant': '#52606D',
+        'charcoal': '#1E242B',
+        'on-charcoal': '#FFFFFF',
+        'outline-variant': '#E2E8F0',
+        'outline': '#CBD5E1',
+        'success': '#157A3C',
+        'zalo-blue': '#0068FF',
+        'on-zalo-blue': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Top Utility Bar (Dark Green) -->
+    <div class="bg-primary-dark text-on-primary-dark border-b border-primary">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="tel:0900123456" class="inline-flex items-center gap-gutter-xs hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">Hotline: 0900 123 456</span>
+          </a>
+          <span class="hidden md:inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Giao hàng &amp; chuyển giao kỹ thuật toàn quốc</span>
+          </span>
+        </div>
+        <div class="inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Bảo hành chính hãng 12 tháng</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Sticky Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Left Logo -->
+        <a href="../homepage/TrangChu.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-primary tracking-tight leading-none" data-design-text-token="title-lg">CỬU LONG AGRI</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Năng Lượng Nông Nghiệp</span>
+          </div>
+        </a>
+
+        <!-- Center Navigation Links -->
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../homepage/TrangChu.html" class="font-label text-label-lg text-on-surface hover:text-primary py-2 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Trang chủ</a>
+          <a href="../product-detail/SanPhamDJI12000iEP.html" class="font-label text-label-lg text-on-surface hover:text-primary py-2 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Máy phát điện nông nghiệp</a>
+          <a href="../homepage/TrangChu.html#catalog" class="font-label text-label-lg text-on-surface hover:text-primary py-2 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Phụ kiện &amp; Pin</a>
+          <a href="../homepage/TrangChu.html#why-us" class="font-label text-label-lg text-on-surface hover:text-primary py-2 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Hướng dẫn kỹ thuật</a>
+          <a href="#top" class="font-label text-label-lg text-primary border-b-2 border-primary py-2" data-design-text-token="label-lg">Liên hệ</a>
+        </nav>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Tìm kiếm sản phẩm" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-alt hover:bg-primary-tint text-on-surface hover:text-primary border border-outline-variant transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+
+          <!-- Shopping Cart with Badge 1 -->
+          <a href="../checkout/TrangMuaHang.html" aria-label="Giỏ hàng có 1 sản phẩm" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-surface-alt hover:bg-primary-tint text-on-surface hover:text-primary border border-outline-variant transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-safety-orange text-on-safety-orange font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">1</span>
+            </span>
+          </a>
+
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#inquiry-form" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+            <span data-design-text-token="label-lg">Tư vấn ngay</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Page Header Banner -->
+      <section class="bg-surface-alt border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-page-margin py-12 lg:py-16 flex flex-col gap-gutter-md">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm">
+            <a href="../homepage/TrangChu.html" class="inline-flex items-center gap-1 font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+              <span>Trang chủ</span>
+            </a>
+            <span class="font-label text-label-md text-on-surface-variant" aria-hidden="true">/</span>
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Liên hệ</span>
+          </nav>
+
+          <!-- Headline & Subtitle -->
+          <div class="flex flex-col gap-gutter-sm max-w-3xl">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+              Liên Hệ Tư Vấn Kỹ Thuật &amp; Báo Giá
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Đội ngũ kỹ sư nông nghiệp hỗ trợ 24/7 — từ tư vấn chọn công suất máy phát điện đến bảo hành tận nơi.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Quick Contact Cards (4-column row, clean unboxed icons & no redundant badges) -->
+      <section class="bg-surface border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- Card 1: Hotline Kinh Doanh -->
+          <a href="tel:0900123456" class="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change group">
+            <div class="flex items-center gap-2 text-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+              <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hotline Kinh Doanh</h2>
+            </div>
+            <p class="font-headline text-headline-md text-primary tabular-nums group-hover:underline pt-1" data-design-text-token="headline-md">0900 123 456</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Báo giá máy lẻ, hợp tác xã &amp; đại lý</p>
+          </a>
+
+          <!-- Card 2: Hỗ Trợ Kỹ Thuật 24/7 -->
+          <a href="tel:0900654321" class="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change group">
+            <div class="flex items-center gap-2 text-zalo-blue">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">video_call</span>
+              <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hỗ Trợ Kỹ Thuật 24/7</h2>
+            </div>
+            <p class="font-headline text-headline-md text-primary tabular-nums group-hover:underline pt-1" data-design-text-token="headline-md">0900 654 321</p>
+            <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Zalo hỗ trợ video call ngoài đồng ruộng</p>
+          </a>
+
+          <!-- Card 3: Email Báo Giá Dự Án -->
+          <a href="mailto:kinhdoanh@cuulongagri.vn" class="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change group">
+            <div class="flex items-center gap-2 text-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+              <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Email Báo Giá Dự Án</h2>
+            </div>
+            <p class="font-title text-label-lg text-primary group-hover:underline pt-1.5" data-design-text-token="label-lg">kinhdoanh@cuulongagri.vn</p>
+            <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Nhận báo giá VAT &amp; hợp đồng cung ứng</p>
+          </a>
+
+          <!-- Card 4: Giờ Làm Việc -->
+          <div class="h-full bg-surface border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-2 text-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule</span>
+              <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Giờ Làm Việc</h2>
+            </div>
+            <p class="font-headline text-headline-md text-on-surface tabular-nums pt-1" data-design-text-token="headline-md">07:30 – 18:00</p>
+            <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">Thứ 2 – Chủ Nhật (Kể cả ngày lễ mùa vụ)</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. Main 2-Column Content (50/50 Split) -->
+      <section class="bg-surface-alt">
+        <div class="max-w-[1280px] mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Inquiry Form Card (50%) -->
+          <div id="inquiry-form" class="lg:col-span-6 bg-surface border border-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+                Gửi yêu cầu tư vấn / Báo giá
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Điền thông tin bên dưới, kỹ sư phụ trách khu vực sẽ liên hệ lại trong vòng 15 phút.
+              </p>
+            </div>
+
+            <!-- Inline Success State (Hidden until submitted) -->
+            <div id="form-success-banner" hidden class="bg-primary-tint border border-primary rounded p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-1">
+                <p class="font-title text-title-md text-on-primary-tint" data-design-text-token="title-md">Đã tiếp nhận yêu cầu tư vấn!</p>
+                <p class="font-body text-body-sm text-on-primary-tint" data-design-text-token="body-sm">Kỹ thuật viên Cửu Long Agri sẽ gọi lại qua số điện thoại hoặc Zalo của bạn trong ít phút.</p>
+              </div>
+            </div>
+
+            <form id="contact-form" class="flex flex-col gap-gutter-md" onsubmit="handleContactSubmit(event)">
+              <!-- Row: Name & Phone -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1.5">
+                  <label for="full-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    Họ và tên <span class="text-safety-orange-hover">*</span>
+                  </label>
+                  <input id="full-name" name="full_name" type="text" required placeholder="Nguyễn Văn An" class="w-full rounded border border-outline bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="phone-zalo" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                    Số điện thoại / Zalo <span class="text-safety-orange-hover">*</span>
+                  </label>
+                  <input id="phone-zalo" name="phone" type="tel" required placeholder="0909 123 456" class="w-full rounded border border-outline bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface tabular-nums placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="flex flex-col gap-1.5">
+                <label for="email-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                  Email (không bắt buộc)
+                </label>
+                <input id="email-input" name="email" type="email" placeholder="an.nguyen@htxnongnghiep.vn" class="w-full rounded border border-outline bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+              </div>
+
+              <!-- Dropdown: Nhu cầu của bạn -->
+              <div class="flex flex-col gap-1.5">
+                <label for="inquiry-type" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                  Nhu cầu của bạn
+                </label>
+                <select id="inquiry-type" name="inquiry_type" class="w-full rounded border border-outline bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                  <option value="buy-d12000iep">Mua máy phát điện DJI D12000iEP</option>
+                  <option value="consult-drone">Tư vấn chọn máy cho drone nông nghiệp</option>
+                  <option value="dealer-b2b">Đăng ký làm đại lý / Mua số lượng dự án</option>
+                  <option value="maintenance">Đặt lịch bảo trì &amp; sửa chữa</option>
+                </select>
+              </div>
+
+              <!-- Textarea -->
+              <div class="flex flex-col gap-1.5">
+                <label for="inquiry-notes" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+                  Mô tả nhu cầu hoặc dòng máy bay nông nghiệp đang sử dụng
+                </label>
+                <textarea id="inquiry-notes" name="notes" rows="4" placeholder="Ví dụ: Đang vận hành 2 máy bay DJI Agras T40 tại Đồng Tháp, cần tư vấn máy phát điện sạc nhanh và báo giá giao tận vườn..." class="w-full rounded border border-outline bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary"></textarea>
+              </div>
+
+              <!-- Full-width Orange CTA -->
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg">GỬI YÊU CẦU TƯ VẤN NGAY</span>
+              </button>
+
+              <p class="flex items-center justify-center gap-1.5 font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">lock</span>
+                <span>Thông tin được bảo mật. Hỗ trợ xuất hóa đơn VAT cho công ty &amp; Hợp tác xã.</span>
+              </p>
+            </form>
+          </div>
+
+          <!-- Right Column: Location & Map Card + Branch List (50%) -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+
+            <!-- Interactive-Style Google Map Preview Card -->
+            <div class="bg-surface border border-outline-variant rounded overflow-hidden flex flex-col">
+              <!-- Map Viewport -->
+              <div class="relative h-[340px] bg-surface-alt overflow-hidden">
+                <!-- Vector Map Background -->
+                <svg class="w-full h-full object-cover" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bản đồ vị trí Kho và Showroom Cửu Long Agri">
+                  <rect width="600" height="340" fill="#EDF2EE"></rect>
+                  <!-- City Blocks -->
+                  <rect x="24" y="20" width="120" height="72" rx="4" fill="#E2E8E4"></rect>
+                  <rect x="164" y="20" width="130" height="72" rx="4" fill="#DCE9DF"></rect>
+                  <rect x="316" y="20" width="140" height="72" rx="4" fill="#E2E8E4"></rect>
+                  <rect x="476" y="20" width="100" height="72" rx="4" fill="#DCE9DF"></rect>
+                  <rect x="24" y="114" width="120" height="92" rx="4" fill="#E2E8E4"></rect>
+                  <rect x="164" y="114" width="130" height="92" rx="4" fill="#D4E8DA"></rect>
+                  <rect x="316" y="114" width="140" height="92" rx="4" fill="#E2E8E4"></rect>
+                  <rect x="476" y="114" width="100" height="92" rx="4" fill="#E2E8E4"></rect>
+                  <rect x="24" y="226" width="180" height="90" rx="4" fill="#DCE9DF"></rect>
+                  <rect x="224" y="226" width="160" height="90" rx="4" fill="#E2E8E4"></rect>
+                  <rect x="404" y="226" width="172" height="90" rx="4" fill="#DCE9DF"></rect>
+                  <!-- Secondary Roads -->
+                  <line x1="154" y1="0" x2="154" y2="340" stroke="#FFFFFF" stroke-width="8"></line>
+                  <line x1="305" y1="0" x2="305" y2="340" stroke="#FFFFFF" stroke-width="8"></line>
+                  <line x1="466" y1="0" x2="466" y2="340" stroke="#FFFFFF" stroke-width="8"></line>
+                  <line x1="0" y1="103" x2="600" y2="103" stroke="#FFFFFF" stroke-width="8"></line>
+                  <line x1="0" y1="216" x2="600" y2="216" stroke="#FFFFFF" stroke-width="10"></line>
+                  <!-- Main Highway (Quốc lộ 1A) -->
+                  <path d="M 0 165 L 600 142" stroke="#F8D57E" stroke-width="12"></path>
+                  <path d="M 0 165 L 600 142" stroke="#E5B94C" stroke-width="1.5" stroke-dasharray="6 6"></path>
+                  <!-- Road Badge -->
+                  <rect x="70" y="150" width="74" height="20" rx="4" fill="#157A3C"></rect>
+                  <text x="107" y="164" text-anchor="middle" fill="#FFFFFF" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="700">Quốc lộ 1A</text>
+                  <rect x="355" y="170" width="96" height="20" rx="4" fill="#FFFFFF" stroke="#CBD5E1"></rect>
+                  <text x="403" y="184" text-anchor="middle" fill="#1E242B" font-family="Be Vietnam Pro, sans-serif" font-size="10" font-weight="600">Đ. Tân Tạo - Chợ Đệm</text>
+                </svg>
+
+                <!-- Top-Right Map Zoom Controls -->
+                <div class="absolute top-3 right-3 flex flex-col bg-surface border border-outline-variant rounded overflow-hidden shadow-sm">
+                  <button type="button" aria-label="Phóng to bản đồ" class="w-8 h-8 flex items-center justify-center text-on-surface hover:bg-surface-alt border-b border-outline-variant">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  </button>
+                  <button type="button" aria-label="Thu nhỏ bản đồ" class="w-8 h-8 flex items-center justify-center text-on-surface hover:bg-surface-alt">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+                  </button>
+                </div>
+
+                <!-- Custom Green Map Pin (Centered at Main Showroom) -->
+                <div class="absolute top-[36%] left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                  <div class="px-2.5 py-1 rounded bg-primary text-on-primary font-label text-label-sm shadow-sm mb-1 whitespace-nowrap" data-design-text-token="label-sm">
+                    Cửu Long Agri — Kho chính
+                  </div>
+                  <div class="w-10 h-10 rounded-full bg-primary text-on-primary border-2 border-surface shadow-md flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+                  </div>
+                </div>
+
+                <!-- Floating Info Card -->
+                <div class="absolute bottom-3 left-3 right-3 bg-surface border border-outline-variant rounded p-gutter-md shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-0.5">
+                    <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">
+                      Kho &amp; Showroom Chính — TP. Hồ Chí Minh / Miền Tây
+                    </p>
+                    <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">
+                      Số 258 Quốc lộ 1A, P. Tân Tạo, Q. Bình Tân, TP. HCM
+                    </p>
+                  </div>
+                  <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded bg-primary hover:bg-primary-dark text-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                    <span data-design-text-token="label-sm">Chỉ đường trên Google Maps</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Compact Branch & Warranty Station List -->
+            <div class="bg-surface border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  Hệ thống trạm kỹ thuật &amp; kho hàng
+                </h2>
+                <span class="px-2.5 py-1 rounded-full bg-primary-tint text-on-primary-tint font-label text-label-sm" data-design-text-token="label-sm">3 khu vực</span>
+              </div>
+
+              <div class="flex flex-col divide-y divide-outline-variant">
+                <!-- Branch 1: TP.HCM -->
+                <div class="py-3 first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">warehouse</span>
+                    <div class="flex flex-col gap-0.5">
+                      <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">TP. Hồ Chí Minh (Trụ sở &amp; Kho tổng)</p>
+                      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Số 258 Quốc lộ 1A, P. Tân Tạo, Q. Bình Tân, TP. HCM</p>
+                    </div>
+                  </div>
+                  <a href="tel:0900123456" class="inline-flex items-center gap-1.5 font-label text-label-md text-primary tabular-nums hover:underline shrink-0" data-design-text-token="label-md">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                    <span>0900 123 456</span>
+                  </a>
+                </div>
+
+                <!-- Branch 2: Cần Thơ -->
+                <div class="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">build_circle</span>
+                    <div class="flex flex-col gap-0.5">
+                      <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Cần Thơ (Trạm kỹ thuật ĐBSCL)</p>
+                      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">112 Nguyễn Văn Cừ, Q. Ninh Kiều, TP. Cần Thơ</p>
+                    </div>
+                  </div>
+                  <a href="tel:0900654321" class="inline-flex items-center gap-1.5 font-label text-label-md text-primary tabular-nums hover:underline shrink-0" data-design-text-token="label-md">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                    <span>0900 654 321</span>
+                  </a>
+                </div>
+
+                <!-- Branch 3: Đắk Lắk -->
+                <div class="py-3 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">build_circle</span>
+                    <div class="flex flex-col gap-0.5">
+                      <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Đắk Lắk (Trạm kỹ thuật Tây Nguyên)</p>
+                      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">458 Nguyễn Văn Cừ, P. Tân Lập, TP. Buôn Ma Thuột</p>
+                    </div>
+                  </div>
+                  <a href="tel:0900888777" class="inline-flex items-center gap-1.5 font-label text-label-md text-primary tabular-nums hover:underline shrink-0" data-design-text-token="label-md">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                    <span>0900 888 777</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Clean Footer (Dark Charcoal) -->
+    <footer id="footer" class="bg-charcoal text-on-charcoal">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Company Info -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+            </div>
+            <span class="font-headline text-title-lg text-on-charcoal" data-design-text-token="title-lg">CỬU LONG AGRI</span>
+          </div>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            CÔNG TY TNHH CÔNG NGHỆ NÔNG NGHIỆP CỬU LONG — Đơn vị phân phối chính thức máy phát điện nông nghiệp công suất cao, trạm sạc DJI Agras và thiết bị cơ giới hóa đồng ruộng.
+          </p>
+          <p class="font-mono text-mono-md text-on-charcoal tabular-nums" data-design-text-token="mono-md">MST: 0316 842 910</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-charcoal mb-1" data-design-text-token="title-md">Liên kết nhanh</h3>
+          <a href="../product-detail/SanPhamDJI12000iEP.html" class="font-body text-body-sm text-outline hover:text-on-charcoal" data-design-text-token="body-sm">Máy phát điện DJI D12000iEP</a>
+          <a href="../homepage/TrangChu.html#catalog" class="font-body text-body-sm text-outline hover:text-on-charcoal" data-design-text-token="body-sm">Máy phát điện DJI D12000iE</a>
+          <a href="../homepage/TrangChu.html#catalog" class="font-body text-body-sm text-outline hover:text-on-charcoal" data-design-text-token="body-sm">Phụ kiện &amp; Pin máy bay nông nghiệp</a>
+          <a href="../product-detail/SanPhamDJI12000iEP.html#details" class="font-body text-body-sm text-outline hover:text-on-charcoal" data-design-text-token="body-sm">Chính sách bảo hành 12 tháng</a>
+          <a href="#inquiry-form" class="font-body text-body-sm text-outline hover:text-on-charcoal" data-design-text-token="body-sm">Đăng ký làm đại lý toàn quốc</a>
+        </div>
+
+        <!-- Showroom Addresses -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-charcoal mb-1" data-design-text-token="title-md">Hệ thống Showroom &amp; Kho</h3>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            <strong class="text-on-charcoal">TP. Hồ Chí Minh:</strong> Số 258 Quốc lộ 1A, P. Tân Tạo, Q. Bình Tân, TP. HCM
+          </p>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            <strong class="text-on-charcoal">ĐBSCL (Cần Thơ):</strong> 112 Nguyễn Văn Cừ, Q. Ninh Kiều, TP. Cần Thơ
+          </p>
+          <p class="font-label text-label-md text-on-charcoal tabular-nums pt-1" data-design-text-token="label-md">Hotline: 0900 123 456</p>
+        </div>
+
+        <!-- Zalo QR Code Box -->
+        <div class="lg:col-span-2 flex flex-col items-start lg:items-end gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-charcoal" data-design-text-token="title-md">Quét Zalo OA</h3>
+          <div class="bg-surface p-2.5 rounded border border-outline-variant flex flex-col items-center gap-1.5">
+            <svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mã QR Zalo OA Cửu Long Agri">
+              <rect width="88" height="88" fill="#FFFFFF"></rect>
+              <rect x="6" y="6" width="24" height="24" stroke="#1E242B" stroke-width="4"></rect>
+              <rect x="13" y="13" width="10" height="10" fill="#1E242B"></rect>
+              <rect x="58" y="6" width="24" height="24" stroke="#1E242B" stroke-width="4"></rect>
+              <rect x="65" y="13" width="10" height="10" fill="#1E242B"></rect>
+              <rect x="6" y="58" width="24" height="24" stroke="#1E242B" stroke-width="4"></rect>
+              <rect x="13" y="65" width="10" height="10" fill="#1E242B"></rect>
+              <rect x="36" y="8" width="6" height="6" fill="#1E242B"></rect>
+              <rect x="46" y="8" width="6" height="6" fill="#1E242B"></rect>
+              <rect x="36" y="20" width="10" height="6" fill="#1E242B"></rect>
+              <rect x="8" y="36" width="8" height="6" fill="#1E242B"></rect>
+              <rect x="22" y="36" width="10" height="10" fill="#1E242B"></rect>
+              <rect x="38" y="36" width="12" height="12" fill="#157A3C"></rect>
+              <rect x="56" y="36" width="8" height="8" fill="#1E242B"></rect>
+              <rect x="70" y="36" width="12" height="6" fill="#1E242B"></rect>
+              <rect x="36" y="56" width="10" height="6" fill="#1E242B"></rect>
+              <rect x="52" y="56" width="14" height="6" fill="#1E242B"></rect>
+              <rect x="72" y="56" width="10" height="12" fill="#1E242B"></rect>
+              <rect x="36" y="70" width="8" height="12" fill="#1E242B"></rect>
+              <rect x="50" y="72" width="12" height="10" fill="#1E242B"></rect>
+              <rect x="68" y="74" width="14" height="8" fill="#1E242B"></rect>
+            </svg>
+            <span class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Báo giá nhanh 24/7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-on-surface-variant">
+        <div class="max-w-[1280px] mx-auto px-page-margin pt-4 pb-20 flex flex-wrap items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">© 2026 Cửu Long Agri. Bản quyền thuộc Công ty TNHH Công nghệ Nông nghiệp Cửu Long.</p>
+          <span class="font-label text-label-sm text-outline" data-design-text-token="label-sm">Đã thông báo Bộ Công Thương</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 9. Floating Action Buttons (Bottom-Right) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-center gap-gutter-sm">
+      <a href="tel:0900654321" aria-label="Chat Zalo tư vấn kỹ thuật" class="w-14 h-14 rounded-full bg-zalo-blue text-on-zalo-blue flex items-center justify-center border-2 border-surface shadow-md hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+        <span class="font-headline text-label-lg" data-design-text-token="label-lg">Zalo</span>
+      </a>
+      <a href="tel:0900123456" aria-label="Gọi Hotline 0900 123 456" class="w-14 h-14 rounded-full bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange flex items-center justify-center border-2 border-surface shadow-md transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">call</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      var banner = document.getElementById('form-success-banner');
+      if (banner) {
+        banner.removeAttribute('hidden');
+        banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+  </script>
+
+
+</body></html>
