@@ -64,8 +64,8 @@ export function HomePage({
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="grid grid-cols-3 divide-x divide-outline-variant py-gutter-xs">
-              <div className="px-2 flex items-center justify-center gap-1.5">
+            <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-outline-variant py-gutter-xs">
+              <div className="px-2 py-2 sm:py-0 flex items-center justify-center gap-1.5 whitespace-nowrap">
                 <span
                   className="material-symbols-outlined text-primary text-title-md shrink-0"
                   aria-hidden="true"
@@ -76,7 +76,7 @@ export function HomePage({
                   Công suất 12.000W
                 </span>
               </div>
-              <div className="px-2 flex items-center justify-center gap-1.5">
+              <div className="px-2 py-2 sm:py-0 flex items-center justify-center gap-1.5 whitespace-nowrap">
                 <span
                   className="material-symbols-outlined text-primary text-title-md shrink-0"
                   aria-hidden="true"
@@ -87,7 +87,7 @@ export function HomePage({
                   Sạc nhanh 9-12 phút
                 </span>
               </div>
-              <div className="px-2 flex items-center justify-center gap-1.5">
+              <div className="px-2 py-2 sm:py-0 flex items-center justify-center gap-1.5 whitespace-nowrap">
                 <span
                   className="material-symbols-outlined text-primary text-title-md shrink-0"
                   aria-hidden="true"
@@ -106,7 +106,7 @@ export function HomePage({
       {/* 4. Trust Strip (Airy 4-column bar) */}
       <section className="bg-surface-alt border-b border-outline-variant">
         <div className="max-w-[1280px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg lg:gap-0 lg:divide-x lg:divide-outline-variant">
-          <div className="lg:pr-gutter-lg flex items-start gap-gutter-sm">
+          <div className="lg:pr-5 flex items-start gap-gutter-sm">
             <span
               className="material-symbols-outlined text-headline-md text-primary shrink-0 mt-0.5"
               aria-hidden="true"
@@ -115,13 +115,13 @@ export function HomePage({
             </span>
             <div>
               <h2 className="font-title text-title-md text-on-surface">Hàng chính hãng 100%</h2>
-              <p className="font-body text-body-sm text-on-surface-variant">
+              <p className="font-body text-body-sm text-on-surface-variant text-pretty">
                 Đầy đủ CO/CQ, xuất hóa đơn VAT
               </p>
             </div>
           </div>
 
-          <div className="lg:px-gutter-lg flex items-start gap-gutter-sm">
+          <div className="lg:px-5 flex items-start gap-gutter-sm">
             <span
               className="material-symbols-outlined text-headline-md text-primary shrink-0 mt-0.5"
               aria-hidden="true"
@@ -130,13 +130,13 @@ export function HomePage({
             </span>
             <div>
               <h2 className="font-title text-title-md text-on-surface">Giao máy tận vườn</h2>
-              <p className="font-body text-body-sm text-on-surface-variant">
+              <p className="font-body text-body-sm text-on-surface-variant text-pretty">
                 Vận chuyển &amp; bàn giao 63 tỉnh thành
               </p>
             </div>
           </div>
 
-          <div className="lg:px-gutter-lg flex items-start gap-gutter-sm">
+          <div className="lg:px-5 flex items-start gap-gutter-sm">
             <span
               className="material-symbols-outlined text-headline-md text-primary shrink-0 mt-0.5"
               aria-hidden="true"
@@ -145,13 +145,13 @@ export function HomePage({
             </span>
             <div>
               <h2 className="font-title text-title-md text-on-surface">Hỗ trợ kỹ thuật 24/7</h2>
-              <p className="font-body text-body-sm text-on-surface-variant">
+              <p className="font-body text-body-sm text-on-surface-variant text-pretty">
                 Đội ngũ kỹ sư hướng dẫn trực tiếp
               </p>
             </div>
           </div>
 
-          <div className="lg:pl-gutter-lg flex items-start gap-gutter-sm">
+          <div className="lg:pl-5 flex items-start gap-gutter-sm">
             <span
               className="material-symbols-outlined text-headline-md text-primary shrink-0 mt-0.5"
               aria-hidden="true"
@@ -160,7 +160,7 @@ export function HomePage({
             </span>
             <div>
               <h2 className="font-title text-title-md text-on-surface">Linh kiện sẵn kho</h2>
-              <p className="font-body text-body-sm text-on-surface-variant">
+              <p className="font-body text-body-sm text-on-surface-variant text-pretty">
                 Phụ tùng, nhớt, bugi thay thế ngay
               </p>
             </div>
@@ -169,11 +169,11 @@ export function HomePage({
       </section>
 
       {/* 5. Flagship Product Spotlight & Catalog Grid */}
-      <section id="catalog" className="bg-surface border-b border-outline-variant">
+      <section id="catalog" className="scroll-mt-24 bg-surface border-b border-outline-variant">
         <div className="max-w-[1280px] mx-auto px-page-margin py-section">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
             <div className="flex flex-col gap-gutter-xs">
-              <h2 className="font-headline text-headline-lg text-on-surface">
+              <h2 className="font-headline text-headline-lg text-on-surface text-balance">
                 Dòng Máy Phát Điện Nông Nghiệp Nổi Bật
               </h2>
               <p className="font-body text-body-md text-on-surface-variant">
@@ -184,7 +184,7 @@ export function HomePage({
             <button
               type="button"
               onClick={onDownloadPriceList}
-              className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:underline shrink-0 cursor-pointer"
+              className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:underline shrink-0 whitespace-nowrap cursor-pointer"
             >
               <span>Tải bảng giá B2B PDF</span>
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
@@ -197,7 +197,7 @@ export function HomePage({
             {featuredProducts.map((product) => (
               <article
                 key={product.id}
-                className="h-full bg-surface border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-primary transition-colors duration-state-change ease-state-change"
+                className="h-full bg-surface border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-state-change ease-state-change"
               >
                 <div className="flex flex-col gap-gutter-md">
                   <button
@@ -276,14 +276,14 @@ export function HomePage({
                   <button
                     type="button"
                     onClick={() => onOpenProduct(product.id)}
-                    className="inline-flex items-center justify-center px-gutter-md py-2.5 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer"
+                    className="inline-flex items-center justify-center px-3 py-2.5 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-md transition-colors duration-state-change ease-state-change whitespace-nowrap cursor-pointer"
                   >
                     <span>Xem chi tiết</span>
                   </button>
                   <button
                     type="button"
                     onClick={() => onBuyNow(product.id, 1)}
-                    className="inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer"
+                    className="inline-flex items-center justify-center px-3 py-2.5 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-md transition-colors duration-state-change ease-state-change active:scale-[0.98] whitespace-nowrap cursor-pointer"
                   >
                     <span>Mua ngay</span>
                   </button>
@@ -295,7 +295,7 @@ export function HomePage({
       </section>
 
       {/* 6. Application & Value Section (2-column) */}
-      <section id="why-us" className="bg-surface-alt border-b border-outline-variant">
+      <section id="why-us" className="scroll-mt-24 bg-surface-alt border-b border-outline-variant">
         <div className="max-w-[1280px] mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           {/* Left Value Points */}
           <div className="lg:col-span-6 flex flex-col gap-gutter-lg">

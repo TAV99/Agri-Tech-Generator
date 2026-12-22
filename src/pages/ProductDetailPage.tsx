@@ -122,21 +122,18 @@ export function ProductDetailPage({
               </h1>
 
               {/* Meta Row */}
-              <div className="flex flex-wrap items-center gap-gutter-md pt-1">
-                <span className="font-mono text-mono-md text-on-surface-variant">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-1">
+                <span className="font-mono text-mono-md text-on-surface-variant whitespace-nowrap">
                   Mã SP: {product.sku}
                 </span>
-                <span className="text-outline-variant" aria-hidden="true">
+                <span className="text-outline-variant hidden sm:inline" aria-hidden="true">
                   |
                 </span>
-                <span className="inline-flex items-center gap-1.5 font-label text-label-md text-primary">
-                  <span className="w-2 h-2 rounded-full bg-success" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1.5 font-label text-label-md text-primary whitespace-nowrap">
+                  <span className="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true" />
                   Tình trạng: {product.stockStatus}
                 </span>
-                <span className="text-outline-variant" aria-hidden="true">
-                  |
-                </span>
-                <div className="inline-flex items-center gap-1">
+                <div className="inline-flex items-center gap-0.5 whitespace-nowrap">
                   {Array.from({ length: product.rating }).map((_, i) => (
                     <span
                       key={i}
@@ -226,9 +223,9 @@ export function ProductDetailPage({
                 <button
                   type="button"
                   onClick={() => onBuyNow(product.id, qty)}
-                  className="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange cursor-pointer"
+                  className="flex-1 inline-flex items-center justify-center gap-gutter-sm px-4 sm:px-gutter-lg py-3 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-md sm:text-label-lg transition-colors duration-state-change ease-state-change active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange whitespace-nowrap cursor-pointer"
                 >
-                  <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                  <span className="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">
                     qr_code_2
                   </span>
                   <span>MUA NGAY - THANH TOÁN QR</span>
@@ -238,9 +235,9 @@ export function ProductDetailPage({
               <button
                 type="button"
                 onClick={() => onNavigate('contact', 'inquiry-form')}
-                className="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface border border-primary text-primary hover:bg-primary-tint font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface border border-primary text-primary hover:bg-primary-tint font-label text-label-md sm:text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap cursor-pointer"
               >
-                <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                <span className="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">
                   chat
                 </span>
                 <span>TƯ VẤN KỸ THUẬT QUA ZALO</span>
@@ -285,7 +282,7 @@ export function ProductDetailPage({
       </section>
 
       {/* 3. Detailed Information Section (Tabs + Spec Table + Feature Breakdowns) */}
-      <section id="details" className="bg-surface-alt border-b border-outline-variant">
+      <section id="details" className="scroll-mt-24 bg-surface-alt border-b border-outline-variant">
         <div className="max-w-[1280px] mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
           {/* Tab Header */}
           <div
@@ -308,7 +305,7 @@ export function ProductDetailPage({
                   role="tab"
                   aria-selected={selected}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`px-gutter-lg py-2.5 rounded font-label text-label-lg transition-colors cursor-pointer ${
+                  className={`px-gutter-md sm:px-gutter-lg py-2.5 rounded font-label text-label-md sm:text-label-lg transition-colors whitespace-nowrap cursor-pointer ${
                     selected
                       ? 'bg-primary text-on-primary'
                       : 'bg-surface border border-outline-variant text-on-surface hover:border-primary'
@@ -322,7 +319,7 @@ export function ProductDetailPage({
 
           {/* Tab Panel 1: Specs & Feature Breakdown */}
           {activeTab === 'specs' && (
-            <div role="tabpanel" className="flex flex-col gap-gutter-xl">
+            <div role="tabpanel" className="animate-panel-enter flex flex-col gap-gutter-xl">
               <div className="bg-surface border border-outline-variant rounded-lg overflow-hidden">
                 <div className="px-gutter-lg py-gutter-md bg-primary text-on-primary flex items-center justify-between gap-gutter-md">
                   <h2 className="font-title text-title-lg">
@@ -415,7 +412,7 @@ export function ProductDetailPage({
           {activeTab === 'desc' && (
             <div
               role="tabpanel"
-              className="bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md"
+              className="animate-panel-enter bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md"
             >
               <h2 className="font-headline text-headline-md text-on-surface">
                 {product.descriptionTitle}
@@ -443,7 +440,7 @@ export function ProductDetailPage({
           {activeTab === 'warranty' && (
             <div
               role="tabpanel"
-              className="bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md"
+              className="animate-panel-enter bg-surface border border-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md"
             >
               <h2 className="font-headline text-headline-md text-on-surface">
                 {product.warrantyTitle}
@@ -477,14 +474,14 @@ export function ProductDetailPage({
       </section>
 
       {/* 4. Related Products Section (4-column horizontal row) */}
-      <section id="related" className="bg-surface border-b border-outline-variant">
+      <section id="related" className="scroll-mt-24 bg-surface border-b border-outline-variant">
         <div className="max-w-[1280px] mx-auto px-page-margin py-section">
           <div className="flex items-end justify-between gap-gutter-md mb-gutter-xl">
             <h2 className="font-headline text-headline-lg text-on-surface">Sản phẩm liên quan</h2>
             <button
               type="button"
               onClick={() => onNavigate('home', 'catalog')}
-              className="font-label text-label-lg text-primary hover:underline cursor-pointer"
+              className="font-label text-label-lg text-primary hover:underline whitespace-nowrap shrink-0 cursor-pointer"
             >
               Xem tất cả
             </button>
@@ -494,7 +491,7 @@ export function ProductDetailPage({
             {relatedProducts.map((rel) => (
               <article
                 key={rel.id}
-                className="h-full bg-surface border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-primary transition-colors duration-state-change ease-state-change"
+                className="h-full bg-surface border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-state-change ease-state-change"
               >
                 <div className="flex flex-col gap-gutter-sm">
                   <button

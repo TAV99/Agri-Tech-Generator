@@ -35,8 +35,8 @@ export function Header({
     <>
       {/* 1. Top Utility Bar (Dark Green) */}
       <div className="bg-primary-dark text-on-primary-dark border-b border-primary">
-        <div className="max-w-[1280px] mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
-          <div className="flex items-center gap-gutter-lg">
+        <div className="max-w-[1280px] mx-auto px-page-margin py-1.5 sm:py-2 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
+          <div className="flex items-center gap-gutter-lg min-w-0">
             <a
               href={`tel:${COMPANY_INFO.hotlineRaw}`}
               className="inline-flex items-center gap-gutter-xs hover:underline whitespace-nowrap shrink-0"
@@ -44,7 +44,7 @@ export function Header({
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                 call
               </span>
-              <span className="font-label text-label-md tabular-nums">
+              <span className="font-label text-label-sm sm:text-label-md tabular-nums">
                 Hotline: {COMPANY_INFO.hotline}
               </span>
             </a>
@@ -61,14 +61,17 @@ export function Header({
             <span className="material-symbols-outlined text-title-md" aria-hidden="true">
               verified_user
             </span>
-            <span className="font-label text-label-md">Bảo hành chính hãng 12 tháng</span>
+            <span className="font-label text-label-sm sm:text-label-md">
+              <span className="sm:hidden">BH chính hãng 12T</span>
+              <span className="hidden sm:inline">Bảo hành chính hãng 12 tháng</span>
+            </span>
           </div>
         </div>
       </div>
 
       {/* 2. Sticky Header */}
       <header className="sticky top-0 z-40 bg-surface border-b border-outline-variant">
-        <div className="max-w-[1280px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <div className="max-w-[1280px] mx-auto px-page-margin h-16 sm:h-20 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
           {/* Left Logo */}
           <button
             type="button"

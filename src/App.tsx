@@ -287,15 +287,15 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-charcoal text-on-charcoal px-gutter-lg py-3 rounded-lg shadow-lg flex items-center gap-gutter-sm border border-primary/40"
+          className="fixed bottom-4 sm:bottom-6 left-4 sm:left-6 z-50 pointer-events-none animate-panel-enter bg-charcoal text-on-charcoal px-gutter-md py-3 rounded-lg shadow-lg flex items-center gap-gutter-sm border border-primary/40 max-w-[calc(100vw-96px)] sm:max-w-[440px]"
         >
           <span
-            className="material-symbols-outlined material-symbols-filled text-primary text-title-md"
+            className="material-symbols-outlined material-symbols-filled text-primary text-title-md shrink-0"
             aria-hidden="true"
           >
             check_circle
           </span>
-          <span className="font-label text-label-md whitespace-nowrap">{toast}</span>
+          <span className="font-label text-label-md truncate">{toast}</span>
         </div>
       )}
     </div>

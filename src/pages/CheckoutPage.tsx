@@ -610,9 +610,9 @@ export function CheckoutPage({
             {/* Large Full-Width Orange CTA Button */}
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-4 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-gutter-sm px-4 sm:px-gutter-lg py-4 rounded bg-safety-orange hover:bg-safety-orange-hover text-on-safety-orange font-label text-label-md sm:text-label-lg transition-colors duration-state-change ease-state-change active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange whitespace-nowrap cursor-pointer"
             >
-              <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+              <span className="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">
                 {form.paymentMethod === 'cod' ? 'check_circle' : 'qr_code_2'}
               </span>
               <span>

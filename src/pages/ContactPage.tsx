@@ -86,7 +86,7 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
         <div className="max-w-[1280px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
           <a
             href={`tel:${COMPANY_INFO.hotlineRaw}`}
-            className="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change group"
+            className="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary hover:-translate-y-0.5 hover:shadow-sm rounded p-gutter-lg flex flex-col gap-gutter-xs transition-all duration-state-change ease-state-change group"
           >
             <div className="flex items-center gap-2 text-primary">
               <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
@@ -104,7 +104,7 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
 
           <a
             href={`tel:${COMPANY_INFO.techHotlineRaw}`}
-            className="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change group"
+            className="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary hover:-translate-y-0.5 hover:shadow-sm rounded p-gutter-lg flex flex-col gap-gutter-xs transition-all duration-state-change ease-state-change group"
           >
             <div className="flex items-center gap-2 text-zalo-blue">
               <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
@@ -122,7 +122,7 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
 
           <a
             href={`mailto:${COMPANY_INFO.email}`}
-            className="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change group"
+            className="h-full bg-surface hover:bg-surface-alt border border-outline-variant hover:border-primary hover:-translate-y-0.5 hover:shadow-sm rounded p-gutter-lg flex flex-col gap-gutter-xs transition-all duration-state-change ease-state-change group"
           >
             <div className="flex items-center gap-2 text-primary">
               <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
@@ -130,7 +130,7 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
               </span>
               <h2 className="font-title text-title-md text-on-surface">Email Báo Giá Dự Án</h2>
             </div>
-            <p className="font-title text-label-lg text-primary group-hover:underline pt-1.5 break-all">
+            <p className="font-title text-label-lg text-primary group-hover:underline pt-1.5 whitespace-nowrap overflow-hidden text-ellipsis">
               {COMPANY_INFO.email}
             </p>
             <p className="font-body text-body-sm text-on-surface-variant text-balance">
@@ -161,7 +161,7 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
           {/* Left Column: Inquiry Form Card */}
           <div
             id="inquiry-form"
-            className="lg:col-span-6 bg-surface border border-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg"
+            className="scroll-mt-24 lg:col-span-6 bg-surface border border-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg"
           >
             <div className="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
               <h2 className="font-headline text-headline-md text-on-surface">
@@ -354,17 +354,17 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
                       {selectedBranch.roadLabel}
                     </text>
                     <rect
-                      x="355"
+                      x="348"
                       y="170"
-                      width="112"
-                      height="20"
+                      width="132"
+                      height="22"
                       rx="4"
                       fill="#FFFFFF"
                       stroke="#CBD5E1"
                     />
                     <text
-                      x="411"
-                      y="184"
+                      x="414"
+                      y="185"
                       textAnchor="middle"
                       fill="#1E242B"
                       fontFamily="Be Vietnam Pro, sans-serif"
@@ -422,11 +422,11 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
 
                 {/* Floating Info Card */}
                 <div className="absolute bottom-3 left-3 right-3 bg-surface border border-outline-variant rounded p-gutter-md shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
-                  <div className="flex flex-col gap-0.5">
-                    <p className="font-title text-title-md text-on-surface">
+                  <div className="flex flex-col gap-0.5 min-w-0 flex-1">
+                    <p className="font-title text-title-md text-on-surface leading-snug text-pretty">
                       {selectedBranch.shortTitle}
                     </p>
-                    <p className="font-body text-body-sm text-on-surface-variant text-balance">
+                    <p className="font-body text-body-sm text-on-surface-variant text-pretty">
                       {selectedBranch.address}
                     </p>
                   </div>
@@ -436,12 +436,12 @@ export function ContactPage({ onNavigate, onSubmitInquiry }: ContactPageProps) {
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded bg-primary hover:bg-primary-dark text-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change"
+                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-primary hover:bg-primary-dark text-on-primary font-label text-label-sm shrink-0 whitespace-nowrap transition-colors duration-state-change ease-state-change"
                   >
-                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                    <span className="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">
                       directions
                     </span>
-                    <span>Chỉ đường trên Google Maps</span>
+                    <span>Chỉ đường Google Maps</span>
                   </a>
                 </div>
               </div>

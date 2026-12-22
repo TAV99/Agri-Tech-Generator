@@ -200,12 +200,14 @@ export function VietQrPage({
             </h2>
 
             {/* Official VietQR / Napas 247 Framed Card */}
-            <div className="w-full max-w-[300px] bg-surface border-2 border-primary rounded-lg p-gutter-md flex flex-col items-center gap-gutter-sm">
+            <div className="w-full max-w-[364px] bg-surface border-2 border-primary rounded-lg p-gutter-md flex flex-col items-center gap-gutter-sm">
               <div className="w-full flex items-center justify-between border-b border-outline-variant pb-2">
-                <span className="font-headline text-label-md text-primary tracking-wide">
+                <span className="font-headline text-label-md text-primary tracking-wide whitespace-nowrap">
                   {COMPANY_INFO.bankShort}
                 </span>
-                <span className="font-mono text-label-sm text-on-surface-variant">NAPAS 247</span>
+                <span className="font-mono text-label-sm text-on-surface-variant whitespace-nowrap">
+                  NAPAS 247
+                </span>
               </div>
 
               <div className="relative p-3 bg-surface">
@@ -229,24 +231,24 @@ export function VietQrPage({
                 <VietQrSvg orderCode={order.orderCode} svgRef={qrSvgRef} />
               </div>
 
-              <div className="w-full pt-2 border-t border-outline-variant flex items-center justify-between">
-                <span className="font-body text-body-sm text-on-surface-variant">
+              <div className="w-full pt-2 border-t border-outline-variant flex items-center justify-between gap-2">
+                <span className="font-body text-body-sm text-on-surface-variant whitespace-nowrap">
                   {order.paymentMethod === 'deposit20' ? 'Số tiền cọc (20%)' : 'Số tiền cần chuyển'}
                 </span>
-                <span className="font-headline text-headline-md text-safety-orange tabular-nums">
+                <span className="font-headline text-title-lg sm:text-headline-md text-safety-orange tabular-nums whitespace-nowrap">
                   {formatVND(order.payableNow)}
                 </span>
               </div>
             </div>
 
             {/* Secondary Buttons */}
-            <div className="w-full max-w-[300px] grid grid-cols-2 gap-gutter-sm">
+            <div className="w-full max-w-[364px] grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
               <button
                 type="button"
                 onClick={handleDownloadQr}
-                className="inline-flex items-center justify-center gap-1 px-3 py-2 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-sm transition-colors duration-state-change ease-state-change cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-2.5 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-sm transition-colors duration-state-change ease-state-change whitespace-nowrap cursor-pointer"
               >
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                <span className="material-symbols-outlined text-[18px] leading-none shrink-0" aria-hidden="true">
                   download
                 </span>
                 <span>Tải mã QR về máy</span>
@@ -254,9 +256,9 @@ export function VietQrPage({
               <button
                 type="button"
                 onClick={() => setShowGuideModal(true)}
-                className="inline-flex items-center justify-center gap-1 px-3 py-2 rounded border border-outline-variant text-on-surface hover:border-primary font-label text-label-sm transition-colors duration-state-change ease-state-change cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 px-2.5 py-2.5 rounded border border-outline-variant text-on-surface hover:border-primary font-label text-label-sm transition-colors duration-state-change ease-state-change whitespace-nowrap cursor-pointer"
               >
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                <span className="material-symbols-outlined text-[18px] leading-none shrink-0" aria-hidden="true">
                   help_outline
                 </span>
                 <span>Hướng dẫn quét mã</span>
@@ -380,12 +382,27 @@ export function VietQrPage({
 
             {/* Live Status Indicator */}
             <div className="flex items-center gap-gutter-sm py-1">
-              <span
-                className="material-symbols-outlined text-primary text-title-lg animate-spin shrink-0"
+              <svg
+                className="w-5 h-5 text-primary animate-spin shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
                 aria-hidden="true"
               >
-                progress_activity
-              </span>
+                <circle
+                  className="opacity-25"
+                  cx="12"
+                  cy="12"
+                  r="9"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                />
+                <path
+                  d="M21 12a9 9 0 0 0-9-9"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                />
+              </svg>
               <span className="font-label text-label-md text-on-surface">
                 Đang chờ hệ thống xác nhận giao dịch...
               </span>
@@ -396,9 +413,9 @@ export function VietQrPage({
               <button
                 type="button"
                 onClick={onGoContact}
-                className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer"
+                className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded border border-primary text-primary hover:bg-primary-tint font-label text-label-md transition-colors duration-state-change ease-state-change whitespace-nowrap cursor-pointer"
               >
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                <span className="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">
                   chat
                 </span>
                 <span>Gửi biên lai qua Zalo ngay</span>
@@ -406,9 +423,9 @@ export function VietQrPage({
               <button
                 type="button"
                 onClick={onMarkPaid}
-                className="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded bg-primary hover:bg-primary-dark text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer"
+                className="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded bg-primary hover:bg-primary-dark text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change active:scale-[0.99] whitespace-nowrap cursor-pointer"
               >
-                <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
+                <span className="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">
                   check_circle
                 </span>
                 <span>Tôi đã chuyển khoản</span>

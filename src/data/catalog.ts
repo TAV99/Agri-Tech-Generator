@@ -1,26 +1,16 @@
 import { BranchInfo, Product } from '../types';
 
 export const IMAGES = {
-  heroGenerator:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBkif7W6kGaInxfgzdX5LljF5EpAWPwyAgEU6CQobp_IzBwJ2aNQ-2h-l8UcvhKTNY2XjeNhqsg7fA8CCSU2HTsxnQCEEa21FW0ZP4QjC0dQdVzfHBGk7TKSKheMLfufceIVasZk5SC35N3EIiRrcfIOjzeBGjdCdJlFB-wDmBxyHYxarZBWBgNf3ofnNBhWUAHP5qjHhHVfxcr3FyUgwFwtubR5knspIJKAyE7RleQHoxbiGCjVxA',
-  productD12000iEP:
-    'https://lh3.googleusercontent.com/aida/ALJJyrATHLmVIC3yRT8nA0J5Xr7iSAazWHFH7d0S6Z7N2ENzNdmStoCOc7gss8V1ekZiE8_UQkY-L9mG60H1f2P4DHPA4-yAA7uT9yRly9oSksLBBs_fPToByfFqUDneMQo9ekNazarG5SGy9g9R3_WIBe7YNWkE_Ias9XDc_SpKxN9s3xMtEzXQjg13pQt5goPvrMB7Z1t01HwVCV8XhHgpj7Sl4IGxcyC5z9TuFF9z7ZslfbAxCkszA_ftQlg9',
-  productD12000iE:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCpaQqTz4uu-D8l2qNSdsxiP1Cd4KQEZc6lk-QBcfxdqZG023ld2Setab1B6reLBSb6FXgUuT1gkUTXZKBuWloaODsazLS7yJdWFm7pbssom_npMfid17lYOUh3yd9GpgltW-1eATe-tgQ9yFVFqkxXxY6rbdvnkQSa1sI24o-pwuDulVHNvLzXsX_nypAaBZ8VB7HJSeUif0HJg0AJljW8tQcQyVZhRskX_jElRtYRY4IuYfxvfBOvVII',
-  product9kW:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC1k3-G-9rCgeG7I8utzLtfevUdfJ8b81HaPQ5H9tG-4y48xyqGjXmYE6inP1ndrEBnxMOYQnRlGgOVcPVA_9HGDQo0wgfHsKWmeA9uSDaCRq9E2iFcLIWCBsa23n4OUUjSSoypo3M39ykrAv2l_5NYywcqZuIxnIG_VtI1AWJ4LqSHBsXbxIGSGyiorW7wTx5pU5YSLByzeLmQCZ-x6NNkhW-ehe-5lOtCfZene7LktNZPqLY',
-  fieldApplication:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAYTPVyA6R5R78osL-M-3DP3ypcOZlHddj8g7LlIkzw1VW3bQqDaaTntegNQSxYDTZk3JYuGF9CTfkRU26xKCvQyXugB5ASPep-W2pLPXG-9vyRwGkycg1zMXqLRD6Mk2o_RzioecEKqI0X9FYTNVm-rgVUP25rUtHbfzpba1GCBr9m_64Y5nztpxIDVvVEOZiD06Kd9kMm4d5Yi7RVZ6azVotKTwvkj8Q2OWww-OQpstnGbQjlVAj8-1M2',
-  galleryControlPanel:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAufD-Wn4Sxvn8zj6snqIAZkKGLwepMrfDP9Ow0PitOpFtfHZDr_hbKPsRwNJHHfuJ-CUrpf60jsBPeVqHrOFPOWWiyKhXxWwCWsI8M_lDNwBsDTtz86FXLGF6l4C5t0d0u-knOdOp9dl70bfRnciNdP_HpbyqWa95PoGEVwwn8_HNg1lkLUBUNgxS88bwK2RtsGcoUPsOIw7IPC2eWImUnRqFmCQnEwiaxK_rgURntqjQi5Tak89nAx_G2-gwFVA',
-  galleryWheelFrame:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAZqsNfuPRUn-ZBTh-yaafzJfVecV6R-vJZMsXhMo-uIVLNaGB04hb8Q12mWnvNBuLSXblcs6dycJ6i9LPtlY_cOGSobIr5QMdr3wTrtn_IL3JYUQiUTZOsmYep7tLaRHq9ABYofvSJFhnw-QLaywikF7wP4ps7XD3_DOb3oUir2_WKcIzBA8-qCNSSKAr7R1b3t6M8rIC4_fzEQhkxD--eWzA0Xh2jT7hzjpXcUlWcQW3vyXp6DdLGNBpw2-g',
-  featureCoolingSystem:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDqc6SdlGg51tejofhot1FREBglKLYj6PmoyNya3i_nuiUZreJbHWRxlUB8_s10I3ZbqN1sCKM8eNNiGPEHmuzjWkUDBmjGsyui4LW8cjU7MCi9vKAhgwZHVuRgpSvzbWWzU20MjDxE8yPfUHXxWFgTB-DV_u2jm3uoz4on2BonaTfOTgDTR1ChWMbHi_lCpk0lS0llKqDU4IlI-wKnZDT7Lmg1E2bx1ljGjbPtlxH0TlyfL1dCRl_3ObUPyxmTEfM',
-  relatedBatteryDb1560:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCvW3Vh2ZsvVw38b2j5a93AyU_-FGIAm6ksWBBu-BVc0sw3ykDQIzXaWSO-E3110h3oo0njRM1svoJxNEdXxEa9KglzWrQmp3ultlECAfukY74wwtXCk78eyRKSjStrxiiqn4NpMLz-WIWyAXpVl2XvgBX9_681Y1WXmRtGt1euaFwbl8L4c_6_ScCJS0DxdcBUwvj8RFisOapxqd47_nSuuOSu3SWDj9rkVZNMuc378gg04skLE7WXYuXzYxvCO_k',
-  relatedSmartCharger:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAriu69gojiXtczLCNFEoBoWwuuPGR0a5RA-1pZVNCnLJynZBf0PRAeLmt826RwBm8R2IUIsNfgjZFu3DXFVFxkqaS_Nx4Gf_Q2QP_CEBAc_FFaPg0uglIHC2aWu7e46mxyhT7DqaUeQrd8Cj8ZW8_-X-IxlDfumqNYfyZryBLkJaTJRnEWRYzx-13gOyrLwwAf5IL0nKFL8rn16uKHKg0sCsWIvai_XYmI8H3RtloM-tAen8BkIlP88pMRrdkB',
+  heroGenerator: '/src/assets/images/hero_dji_d12000iep_1797954747479.jpg',
+  productD12000iEP: '/src/assets/images/hero_dji_d12000iep_1797954747479.jpg',
+  productD12000iE: '/src/assets/images/product_dji_d12000ie_1797954749100.jpg',
+  product9kW: '/src/assets/images/product_agri_9kw_1797954749554.jpg',
+  fieldApplication: '/src/assets/images/field_drone_charging_1797954750068.jpg',
+  galleryControlPanel: '/src/assets/images/generator_control_panel_1797954752472.jpg',
+  galleryWheelFrame: '/src/assets/images/product_dji_d12000ie_1797954749100.jpg',
+  featureCoolingSystem: '/src/assets/images/generator_control_panel_1797954752472.jpg',
+  relatedBatteryDb1560: '/src/assets/images/agri_battery_charger_1797954767267.jpg',
+  relatedSmartCharger: '/src/assets/images/agri_battery_charger_1797954767267.jpg',
 };
 
 export const COMPANY_INFO = {
